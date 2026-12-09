@@ -1,5 +1,5 @@
 {% set name = "CADET-Core" %}
-{% set version = "5.1.2" %}
+{% set version = "5.2.0" %}
 
 package:
   name: cadet
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/cadet/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 2fa08fda115d0a0b5bde2bdbadc2f0a0e8db62e834034d012671f35ce8eb94cf
+  sha256: fa992e95c778d5ea25b7e48c94071dcee6d7f343f1b071b8a594a41070e9c2a0
 
 build:
   number: 0
